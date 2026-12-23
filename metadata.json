@@ -1,0 +1,6 @@
+{
+  "name": "HueLens",
+  "description": "Scan any color-by-number page and color key to preview the finished painting using computer vision and AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
